@@ -1,0 +1,15 @@
+{
+  "id": "F318",
+  "description": "首次 500、第二次成功（验证 rpc auto-retry）",
+  "provider": "openai-completions",
+  "model": "mock-model",
+  "mode": "rpc",
+  "responses": [
+    {
+      "file": "fixtures/sse/openai/text-basic.sse",
+      "status": 500,
+      "body": "{\"error\":{\"message\":\"internal server error\"}}"
+    },
+    { "file": "fixtures/sse/openai/text-basic.sse" }
+  ]
+}

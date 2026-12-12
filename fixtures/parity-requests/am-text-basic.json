@@ -1,0 +1,23 @@
+{
+  "url": "/v1/v1/messages?beta=true",
+  "method": "POST",
+  "headers": {
+    "x-stainless-retry-count": "0",
+    "x-stainless-timeout": "600",
+    "x-stainless-lang": "js",
+    "x-stainless-package-version": "0.124.0",
+    "x-stainless-os": "Linux",
+    "x-stainless-arch": "x64",
+    "x-stainless-runtime": "node",
+    "x-stainless-runtime-version": "v24.22.2",
+    "anthropic-version": "2023-06-01",
+    "x-api-key": "sk-mock",
+    "user-agent": "pi (linux 6.1.0-53-amd64; x64)",
+    "accept": "application/json",
+    "anthropic-dangerous-direct-browser-access": "true",
+    "content-type": "application/json",
+    "accept-language": "*",
+    "sec-fetch-mode": "cors"
+  },
+  "body": "{\"model\":\"mock-model\",\"messages\":[{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"hello\",\"cache_control\":{\"type\":\"ephemeral\"}}]}],\"max_tokens\":4096,\"stream\":true,\"system\":[{\"type\":\"text\",\"text\":\"You are a mock.\",\"cache_control\":{\"type\":\"ephemeral\"}}]}"
+}

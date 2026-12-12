@@ -1,0 +1,20 @@
+{
+  "url": "/v1/chat/completions",
+  "method": "POST",
+  "headers": {
+    "accept": "application/json",
+    "x-stainless-retry-count": "0",
+    "x-stainless-lang": "js",
+    "x-stainless-package-version": "6.40.0",
+    "x-stainless-os": "Linux",
+    "x-stainless-arch": "x64",
+    "x-stainless-runtime": "node",
+    "x-stainless-runtime-version": "v24.22.2",
+    "authorization": "Bearer sk-mock",
+    "user-agent": "pi (linux 6.1.0-53-amd64; x64)",
+    "content-type": "application/json",
+    "accept-language": "*",
+    "sec-fetch-mode": "cors"
+  },
+  "body": "{\"model\":\"mock-model\",\"messages\":[{\"role\":\"system\",\"content\":\"sys\"},{\"role\":\"user\",\"content\":[{\"type\":\"text\",\"text\":\"read a.txt\"}]}],\"stream\":true,\"stream_options\":{\"include_usage\":true},\"store\":false,\"max_completion_tokens\":4096,\"tools\":[{\"type\":\"function\",\"function\":{\"name\":\"read\",\"description\":\"Read a file.\",\"parameters\":{\"type\":\"object\",\"properties\":{\"path\":{\"type\":\"string\"}},\"required\":[\"path\"]}}}]}"
+}
