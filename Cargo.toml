@@ -1,0 +1,45 @@
+[workspace]
+resolver = "2"
+members = ["crates/pi-ai", "crates/pi-core", "crates/pi-cli", "crates/pi-tui", "crates/pi-ext-host", "tools/mock-provider"]
+
+[workspace.package]
+version = "0.87.1"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[workspace.lints.rust]
+# 各 crate 仍以 `#![forbid(unsafe_code)]` 兜底；这里用 `deny` 而不是 `forbid`，
+# 因为 `pi-cli` 的 main 需要**一处**带 SAFETY 的 `libc::signal`（复位 SIGPIPE，见 main.rs）。
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+# 这些是"病了才出现"的缺陷模式，平时不该有；由 clippy 常驻而不是靠人眼。
+# 注：`unwrap_used` / `expect_used` / `panic` 没有放进 lints——
+# 它们对 `tests/` 里的辅助函数不生效（clippy 的 `allow-*-in-tests` 只管 `#[test]`/`cfg(test)`），
+# 本仓仍由 `scripts/lint-banned.sh` 对 `crates/*/src` 做文本级禁止。
+await_holding_lock = "deny"
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip", "raw_value"] }
+serde_yaml = "0.9"
+thiserror = "2"
+tokio = { version = "1", features = ["process", "rt-multi-thread", "macros", "sync", "time", "net", "io-util", "signal"] }
+tokio-util = "0.7"
+futures = "0.3"
+# Q9 已获批准：TS 的 overflow 模式表逐字对齐需要它，见 notes/questions.md
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "stream"] }
+uuid = { version = "1", features = ["v4", "v7"] }
+clap = { version = "4", features = ["derive"] }
+tempfile = "3"
+# SIGPIPE 复位（`std` 没有安全等价 API）；已在依赖树里（tokio/crossterm 传递依赖）。
+libc = "0.2"
+tracing = "0.1"
+
+[profile.release]
+strip = true
