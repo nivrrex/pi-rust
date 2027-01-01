@@ -1,0 +1,894 @@
+[
+  {
+    "text": "hello world",
+    "width": 1,
+    "visible": 11,
+    "wrapped": [
+      "h",
+      "e",
+      "l",
+      "l",
+      "o",
+      "w",
+      "o",
+      "r",
+      "l",
+      "d"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "h"
+  },
+  {
+    "text": "hello world",
+    "width": 5,
+    "visible": 11,
+    "wrapped": [
+      "hello",
+      "world"
+    ],
+    "truncated": "he\u001b[0m...\u001b[0m",
+    "sliced": "hello"
+  },
+  {
+    "text": "hello world",
+    "width": 10,
+    "visible": 11,
+    "wrapped": [
+      "hello",
+      "world"
+    ],
+    "truncated": "hello w\u001b[0m...\u001b[0m",
+    "sliced": "hello worl"
+  },
+  {
+    "text": "hello world",
+    "width": 17,
+    "visible": 11,
+    "wrapped": [
+      "hello world"
+    ],
+    "truncated": "hello world",
+    "sliced": "hello world"
+  },
+  {
+    "text": "hello world",
+    "width": 40,
+    "visible": 11,
+    "wrapped": [
+      "hello world"
+    ],
+    "truncated": "hello world",
+    "sliced": "hello world"
+  },
+  {
+    "text": "",
+    "width": 1,
+    "visible": 0,
+    "wrapped": [
+      ""
+    ],
+    "truncated": "",
+    "sliced": ""
+  },
+  {
+    "text": "",
+    "width": 5,
+    "visible": 0,
+    "wrapped": [
+      ""
+    ],
+    "truncated": "",
+    "sliced": ""
+  },
+  {
+    "text": "",
+    "width": 10,
+    "visible": 0,
+    "wrapped": [
+      ""
+    ],
+    "truncated": "",
+    "sliced": ""
+  },
+  {
+    "text": "",
+    "width": 17,
+    "visible": 0,
+    "wrapped": [
+      ""
+    ],
+    "truncated": "",
+    "sliced": ""
+  },
+  {
+    "text": "",
+    "width": 40,
+    "visible": 0,
+    "wrapped": [
+      ""
+    ],
+    "truncated": "",
+    "sliced": ""
+  },
+  {
+    "text": "中文文本测试",
+    "width": 1,
+    "visible": 12,
+    "wrapped": [
+      "",
+      "中",
+      "",
+      "文",
+      "",
+      "文",
+      "",
+      "本",
+      "",
+      "测",
+      "",
+      "试"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "中"
+  },
+  {
+    "text": "中文文本测试",
+    "width": 5,
+    "visible": 12,
+    "wrapped": [
+      "中文",
+      "文本",
+      "测试"
+    ],
+    "truncated": "中\u001b[0m...\u001b[0m",
+    "sliced": "中文文"
+  },
+  {
+    "text": "中文文本测试",
+    "width": 10,
+    "visible": 12,
+    "wrapped": [
+      "中文文本测",
+      "试"
+    ],
+    "truncated": "中文文\u001b[0m...\u001b[0m",
+    "sliced": "中文文本测"
+  },
+  {
+    "text": "中文文本测试",
+    "width": 17,
+    "visible": 12,
+    "wrapped": [
+      "中文文本测试"
+    ],
+    "truncated": "中文文本测试",
+    "sliced": "中文文本测试"
+  },
+  {
+    "text": "中文文本测试",
+    "width": 40,
+    "visible": 12,
+    "wrapped": [
+      "中文文本测试"
+    ],
+    "truncated": "中文文本测试",
+    "sliced": "中文文本测试"
+  },
+  {
+    "text": "mixed 中文 and english",
+    "width": 1,
+    "visible": 22,
+    "wrapped": [
+      "m",
+      "i",
+      "x",
+      "e",
+      "d",
+      "",
+      "中",
+      "",
+      "文",
+      "a",
+      "n",
+      "d",
+      "e",
+      "n",
+      "g",
+      "l",
+      "i",
+      "s",
+      "h"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "m"
+  },
+  {
+    "text": "mixed 中文 and english",
+    "width": 5,
+    "visible": 22,
+    "wrapped": [
+      "mixed",
+      "中文",
+      "and",
+      "engli",
+      "sh"
+    ],
+    "truncated": "mi\u001b[0m...\u001b[0m",
+    "sliced": "mixed"
+  },
+  {
+    "text": "mixed 中文 and english",
+    "width": 10,
+    "visible": 22,
+    "wrapped": [
+      "mixed 中文",
+      "and",
+      "english"
+    ],
+    "truncated": "mixed \u001b[0m...\u001b[0m",
+    "sliced": "mixed 中文"
+  },
+  {
+    "text": "mixed 中文 and english",
+    "width": 17,
+    "visible": 22,
+    "wrapped": [
+      "mixed 中文 and",
+      "english"
+    ],
+    "truncated": "mixed 中文 and\u001b[0m...\u001b[0m",
+    "sliced": "mixed 中文 and en"
+  },
+  {
+    "text": "mixed 中文 and english",
+    "width": 40,
+    "visible": 22,
+    "wrapped": [
+      "mixed 中文 and english"
+    ],
+    "truncated": "mixed 中文 and english",
+    "sliced": "mixed 中文 and english"
+  },
+  {
+    "text": "\u001b[31mred\u001b[0m text",
+    "width": 1,
+    "visible": 8,
+    "wrapped": [
+      "\u001b[31mr",
+      "\u001b[31me",
+      "\u001b[31md",
+      "\u001b[31m\u001b[0m",
+      "t",
+      "e",
+      "x",
+      "t"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "\u001b[31mr"
+  },
+  {
+    "text": "\u001b[31mred\u001b[0m text",
+    "width": 5,
+    "visible": 8,
+    "wrapped": [
+      "\u001b[31mred\u001b[0m",
+      "text"
+    ],
+    "truncated": "\u001b[31mre\u001b[0m...\u001b[0m",
+    "sliced": "\u001b[31mred\u001b[0m t"
+  },
+  {
+    "text": "\u001b[31mred\u001b[0m text",
+    "width": 10,
+    "visible": 8,
+    "wrapped": [
+      "\u001b[31mred\u001b[0m text"
+    ],
+    "truncated": "\u001b[31mred\u001b[0m text",
+    "sliced": "\u001b[31mred\u001b[0m text"
+  },
+  {
+    "text": "\u001b[31mred\u001b[0m text",
+    "width": 17,
+    "visible": 8,
+    "wrapped": [
+      "\u001b[31mred\u001b[0m text"
+    ],
+    "truncated": "\u001b[31mred\u001b[0m text",
+    "sliced": "\u001b[31mred\u001b[0m text"
+  },
+  {
+    "text": "\u001b[31mred\u001b[0m text",
+    "width": 40,
+    "visible": 8,
+    "wrapped": [
+      "\u001b[31mred\u001b[0m text"
+    ],
+    "truncated": "\u001b[31mred\u001b[0m text",
+    "sliced": "\u001b[31mred\u001b[0m text"
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "width": 1,
+    "visible": 30,
+    "wrapped": [
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "a"
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "width": 5,
+    "visible": 30,
+    "wrapped": [
+      "aaaaa",
+      "aaaaa",
+      "aaaaa",
+      "aaaaa",
+      "aaaaa",
+      "aaaaa"
+    ],
+    "truncated": "aa\u001b[0m...\u001b[0m",
+    "sliced": "aaaaa"
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "width": 10,
+    "visible": 30,
+    "wrapped": [
+      "aaaaaaaaaa",
+      "aaaaaaaaaa",
+      "aaaaaaaaaa"
+    ],
+    "truncated": "aaaaaaa\u001b[0m...\u001b[0m",
+    "sliced": "aaaaaaaaaa"
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "width": 17,
+    "visible": 30,
+    "wrapped": [
+      "aaaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa"
+    ],
+    "truncated": "aaaaaaaaaaaaaa\u001b[0m...\u001b[0m",
+    "sliced": "aaaaaaaaaaaaaaaaa"
+  },
+  {
+    "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "width": 40,
+    "visible": 30,
+    "wrapped": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "truncated": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sliced": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "text": "word word word word word word word word word word",
+    "width": 1,
+    "visible": 49,
+    "wrapped": [
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d",
+      "w",
+      "o",
+      "r",
+      "d"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "w"
+  },
+  {
+    "text": "word word word word word word word word word word",
+    "width": 5,
+    "visible": 49,
+    "wrapped": [
+      "word",
+      "word",
+      "word",
+      "word",
+      "word",
+      "word",
+      "word",
+      "word",
+      "word",
+      "word"
+    ],
+    "truncated": "wo\u001b[0m...\u001b[0m",
+    "sliced": "word "
+  },
+  {
+    "text": "word word word word word word word word word word",
+    "width": 10,
+    "visible": 49,
+    "wrapped": [
+      "word word",
+      "word word",
+      "word word",
+      "word word",
+      "word word"
+    ],
+    "truncated": "word wo\u001b[0m...\u001b[0m",
+    "sliced": "word word "
+  },
+  {
+    "text": "word word word word word word word word word word",
+    "width": 17,
+    "visible": 49,
+    "wrapped": [
+      "word word word",
+      "word word word",
+      "word word word",
+      "word"
+    ],
+    "truncated": "word word word\u001b[0m...\u001b[0m",
+    "sliced": "word word word wo"
+  },
+  {
+    "text": "word word word word word word word word word word",
+    "width": 40,
+    "visible": 49,
+    "wrapped": [
+      "word word word word word word word word",
+      "word word"
+    ],
+    "truncated": "word word word word word word word wo\u001b[0m...\u001b[0m",
+    "sliced": "word word word word word word word word "
+  },
+  {
+    "text": "emoji 😀😀 test",
+    "width": 1,
+    "visible": 15,
+    "wrapped": [
+      "e",
+      "m",
+      "o",
+      "j",
+      "i",
+      "",
+      "😀",
+      "😀",
+      "t",
+      "e",
+      "s",
+      "t"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "e"
+  },
+  {
+    "text": "emoji 😀😀 test",
+    "width": 5,
+    "visible": 15,
+    "wrapped": [
+      "emoji",
+      "😀😀",
+      "test"
+    ],
+    "truncated": "em\u001b[0m...\u001b[0m",
+    "sliced": "emoji"
+  },
+  {
+    "text": "emoji 😀😀 test",
+    "width": 10,
+    "visible": 15,
+    "wrapped": [
+      "emoji 😀😀",
+      "test"
+    ],
+    "truncated": "emoji \u001b[0m...\u001b[0m",
+    "sliced": "emoji 😀😀"
+  },
+  {
+    "text": "emoji 😀😀 test",
+    "width": 17,
+    "visible": 15,
+    "wrapped": [
+      "emoji 😀😀 test"
+    ],
+    "truncated": "emoji 😀😀 test",
+    "sliced": "emoji 😀😀 test"
+  },
+  {
+    "text": "emoji 😀😀 test",
+    "width": 40,
+    "visible": 15,
+    "wrapped": [
+      "emoji 😀😀 test"
+    ],
+    "truncated": "emoji 😀😀 test",
+    "sliced": "emoji 😀😀 test"
+  },
+  {
+    "text": "tab\there",
+    "width": 1,
+    "visible": 10,
+    "wrapped": [
+      "t",
+      "a",
+      "b",
+      "",
+      "h",
+      "e",
+      "r",
+      "e"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "t"
+  },
+  {
+    "text": "tab\there",
+    "width": 5,
+    "visible": 10,
+    "wrapped": [
+      "tab",
+      "\the",
+      "re"
+    ],
+    "truncated": "ta\u001b[0m...\u001b[0m",
+    "sliced": "tab\t"
+  },
+  {
+    "text": "tab\there",
+    "width": 10,
+    "visible": 10,
+    "wrapped": [
+      "tab\there"
+    ],
+    "truncated": "tab\there",
+    "sliced": "tab\there"
+  },
+  {
+    "text": "tab\there",
+    "width": 17,
+    "visible": 10,
+    "wrapped": [
+      "tab\there"
+    ],
+    "truncated": "tab\there",
+    "sliced": "tab\there"
+  },
+  {
+    "text": "tab\there",
+    "width": 40,
+    "visible": 10,
+    "wrapped": [
+      "tab\there"
+    ],
+    "truncated": "tab\there",
+    "sliced": "tab\there"
+  },
+  {
+    "text": "combining é vs é",
+    "width": 1,
+    "visible": 16,
+    "wrapped": [
+      "c",
+      "o",
+      "m",
+      "b",
+      "i",
+      "n",
+      "i",
+      "n",
+      "g",
+      "é",
+      "v",
+      "s",
+      "é"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "c"
+  },
+  {
+    "text": "combining é vs é",
+    "width": 5,
+    "visible": 16,
+    "wrapped": [
+      "combi",
+      "ning",
+      "é vs",
+      "é"
+    ],
+    "truncated": "co\u001b[0m...\u001b[0m",
+    "sliced": "combi"
+  },
+  {
+    "text": "combining é vs é",
+    "width": 10,
+    "visible": 16,
+    "wrapped": [
+      "combining",
+      "é vs é"
+    ],
+    "truncated": "combini\u001b[0m...\u001b[0m",
+    "sliced": "combining "
+  },
+  {
+    "text": "combining é vs é",
+    "width": 17,
+    "visible": 16,
+    "wrapped": [
+      "combining é vs é"
+    ],
+    "truncated": "combining é vs é",
+    "sliced": "combining é vs é"
+  },
+  {
+    "text": "combining é vs é",
+    "width": 40,
+    "visible": 16,
+    "wrapped": [
+      "combining é vs é"
+    ],
+    "truncated": "combining é vs é",
+    "sliced": "combining é vs é"
+  },
+  {
+    "text": "日本語のテキストは幅が広い",
+    "width": 1,
+    "visible": 26,
+    "wrapped": [
+      "",
+      "日",
+      "",
+      "本",
+      "",
+      "語",
+      "",
+      "の",
+      "",
+      "テ",
+      "",
+      "キ",
+      "",
+      "ス",
+      "",
+      "ト",
+      "",
+      "は",
+      "",
+      "幅",
+      "",
+      "が",
+      "",
+      "広",
+      "",
+      "い"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "日"
+  },
+  {
+    "text": "日本語のテキストは幅が広い",
+    "width": 5,
+    "visible": 26,
+    "wrapped": [
+      "日本",
+      "語の",
+      "テキ",
+      "スト",
+      "は幅",
+      "が広",
+      "い"
+    ],
+    "truncated": "日\u001b[0m...\u001b[0m",
+    "sliced": "日本語"
+  },
+  {
+    "text": "日本語のテキストは幅が広い",
+    "width": 10,
+    "visible": 26,
+    "wrapped": [
+      "日本語のテ",
+      "キストは幅",
+      "が広い"
+    ],
+    "truncated": "日本語\u001b[0m...\u001b[0m",
+    "sliced": "日本語のテ"
+  },
+  {
+    "text": "日本語のテキストは幅が広い",
+    "width": 17,
+    "visible": 26,
+    "wrapped": [
+      "日本語のテキスト",
+      "は幅が広い"
+    ],
+    "truncated": "日本語のテキス\u001b[0m...\u001b[0m",
+    "sliced": "日本語のテキストは"
+  },
+  {
+    "text": "日本語のテキストは幅が広い",
+    "width": 40,
+    "visible": 26,
+    "wrapped": [
+      "日本語のテキストは幅が広い"
+    ],
+    "truncated": "日本語のテキストは幅が広い",
+    "sliced": "日本語のテキストは幅が広い"
+  },
+  {
+    "text": "long-line-without-spaces-abcdefghijklmnopqrstuvwxyz",
+    "width": 1,
+    "visible": 51,
+    "wrapped": [
+      "l",
+      "o",
+      "n",
+      "g",
+      "-",
+      "l",
+      "i",
+      "n",
+      "e",
+      "-",
+      "w",
+      "i",
+      "t",
+      "h",
+      "o",
+      "u",
+      "t",
+      "-",
+      "s",
+      "p",
+      "a",
+      "c",
+      "e",
+      "s",
+      "-",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z"
+    ],
+    "truncated": "\u001b[0m.\u001b[0m",
+    "sliced": "l"
+  },
+  {
+    "text": "long-line-without-spaces-abcdefghijklmnopqrstuvwxyz",
+    "width": 5,
+    "visible": 51,
+    "wrapped": [
+      "long-",
+      "line-",
+      "witho",
+      "ut-sp",
+      "aces-",
+      "abcde",
+      "fghij",
+      "klmno",
+      "pqrst",
+      "uvwxy",
+      "z"
+    ],
+    "truncated": "lo\u001b[0m...\u001b[0m",
+    "sliced": "long-"
+  },
+  {
+    "text": "long-line-without-spaces-abcdefghijklmnopqrstuvwxyz",
+    "width": 10,
+    "visible": 51,
+    "wrapped": [
+      "long-line-",
+      "without-sp",
+      "aces-abcde",
+      "fghijklmno",
+      "pqrstuvwxy",
+      "z"
+    ],
+    "truncated": "long-li\u001b[0m...\u001b[0m",
+    "sliced": "long-line-"
+  },
+  {
+    "text": "long-line-without-spaces-abcdefghijklmnopqrstuvwxyz",
+    "width": 17,
+    "visible": 51,
+    "wrapped": [
+      "long-line-without",
+      "-spaces-abcdefghi",
+      "jklmnopqrstuvwxyz"
+    ],
+    "truncated": "long-line-with\u001b[0m...\u001b[0m",
+    "sliced": "long-line-without"
+  },
+  {
+    "text": "long-line-without-spaces-abcdefghijklmnopqrstuvwxyz",
+    "width": 40,
+    "visible": 51,
+    "wrapped": [
+      "long-line-without-spaces-abcdefghijklmno",
+      "pqrstuvwxyz"
+    ],
+    "truncated": "long-line-without-spaces-abcdefghijkl\u001b[0m...\u001b[0m",
+    "sliced": "long-line-without-spaces-abcdefghijklmno"
+  }
+]

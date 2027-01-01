@@ -1,0 +1,9 @@
+{
+  "responses": [
+    {
+      "file": "fixtures/sse/openai/text-basic.sse",
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"preflight rejected: prompt is too long — estimated 161846 prompt tokens exceeds the model's maximum safe input of 161840 tokens (context 196608, max_tokens 32768)\",\"type\":\"invalid_request_error\",\"code\":\"invalid_request\"}}"
+    }
+  ]
+}
